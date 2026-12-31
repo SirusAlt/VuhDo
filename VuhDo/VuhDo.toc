@@ -1,6 +1,6 @@
 ## Interface: 50400
 ## Title: VuhDo
-## Author: Iza@Gilneas
+## Author: Iza@Gilneas, Altruist
 ## Version: 2.28
 ## Notes: Raid Frames providing click-heal functionality, buff and debuff control, main tank management and much more
 ## Notes-ruRU: Аддон создает панели с фреймами союзников, танков, питомцев с отображением на них хп, мп, бафов, дебафов, хотов и прочего.
